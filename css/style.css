@@ -1,0 +1,109 @@
+body {
+    background-color: #f0f5f8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #123b56;
+    font-size: 40px;
+}
+
+p {
+    color: #555555;
+    font-size: 18px;
+}
+header {
+    background-color: #123b56;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+img {
+    width: 500px;
+    max-width: 90%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px;
+}
+h2 {
+    color: #123b56;
+    font-size: 28px;
+    margin-top: 30px;
+}
+
+p {
+    line-height: 1.8;
+    margin: 15px;
+}
+.place {
+    background-color: white;
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 800px;
+    border-radius: 12px;
+}
+.place h2 {
+    margin-top: 0;
+}
+
+.place img {
+    display: block;
+    margin: 15px auto;
+}
+input, textarea {
+    width: 80%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background-color: #123b56;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d5b7a;
+}
+
+footer {
+    background-color: #123b56;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+footer p {
+    color: white;
+}
